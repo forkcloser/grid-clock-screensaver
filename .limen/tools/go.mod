@@ -3,7 +3,7 @@
 // project's go.mod (book/tooling.md).
 module tools
 
-go 1.26.8
+go 1.27.0
 
 tool (
 	github.com/forkcloser/dot/cmd/dot
