@@ -20,5 +20,5 @@ packages:
   # --- farcloser tools (local registry; standard once registered upstream) ---
   - name: farcloser/limen@v0.33.0 # renovate: depName=farcloser/limen
     registry: local
-  - name: golang/go@go1.27.4
+  - name: golang/go@go1.27.5
   - import: ../.limen/hermetic.yaml
