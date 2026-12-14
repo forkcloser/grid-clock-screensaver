@@ -121,7 +121,8 @@ case "$version" in
     v*) ;;
     *) version="v$version" ;;
 esac
-printf '%s' "$version" | grep -qE '^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z][0-9A-Za-z.-]*)?$' \
+shape='^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z][0-9A-Za-z.-]*)?$'
+[[ "$version" =~ $shape ]] \
     || die "version must look like X.Y.Z or vX.Y.Z (got '$version')"
 
 # goreleaser keys asset names on the version WITHOUT the v.
