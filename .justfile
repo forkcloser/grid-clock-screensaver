@@ -136,7 +136,8 @@ verify-assets version=DEV_VERSION:
     actual=$(plutil -extract CFBundleShortVersionString raw -o - "$saver/Contents/Info.plist")
     [ "$actual" = '{{ version }}' ] || fail "the bundle is version '$actual', expected '{{ version }}'"
     just do apple-verify-signed "$saver"
-    if codesign -d --verbose=2 "$saver" 2>&1 | grep -q '^Authority=Developer ID Application'; then
+    details=$(codesign -d --verbose=2 "$saver" 2>&1) || fail "codesign does not describe $saver: $details"
+    if grep -q '^Authority=Developer ID Application' <<< "$details"; then
         just do apple-verify-notarized "$saver"
     fi
     echo "verify-assets: $archive holds {{ SAVER }} {{ version }}"
