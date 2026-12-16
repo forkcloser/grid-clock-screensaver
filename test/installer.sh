@@ -31,7 +31,7 @@ run() {
 }
 
 has() {
-    printf '%s\n' "$output" | grep -qF -- "$1"
+    [[ "$output" == *"$1"* ]]
 }
 
 releases="https://github.com/forkcloser/grid-clock-screensaver/releases/download"
