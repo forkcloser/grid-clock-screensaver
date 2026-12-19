@@ -1,0 +1,11 @@
+description: "A word clock screensaver for macOS: a grid of letters whose lit ones read out the time. Fork of chrstphrknwtn/grid-clock-screensaver, ported to modern macOS."
+topics:
+  - clock
+  - core-text
+  - fork
+  - macos
+  - macos-screensaver
+  - objective-c
+  - screensaver
+  - word-clock
+  - xcode
