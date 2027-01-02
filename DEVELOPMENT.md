@@ -146,8 +146,8 @@ shasum -a 256 -c checksums.txt   # the archive and install.sh
 `just do release vX.Y.Z` verifies a clean tree, creates a signed tag and pushes
 it. The tag push runs the release workflow, a thin caller of limen's Apple
 release lane (`limen-release-apple.yaml`), whose two jobs, what each holds and
-what each verifies are limen's
-[`book/releasing.md`](https://github.com/farcloser/limen/blob/main/book/releasing.md).
+what each verifies are in the engineering book,
+[`book/releasing.md`](https://github.com/farcloser/regula/blob/main/book/releasing.md).
 Pushing `v*` tags is restricted by a repository ruleset.
 
 What is this project's: the `release` environment holds the five secrets the
